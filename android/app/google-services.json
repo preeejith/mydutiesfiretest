@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "806297375156",
+    "project_id": "demodatabase-20cea",
+    "storage_bucket": "demodatabase-20cea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806297375156:android:dede6e58760050e83a22e1",
+        "android_client_info": {
+          "package_name": "com.example.demodatabasefirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvEdntbd880lHTP0OgmM_ukWVtAxP2rj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
